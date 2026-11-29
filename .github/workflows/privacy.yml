@@ -1,0 +1,21 @@
+# Server-side backstop: every push and pull request is checked, across the whole history.
+# The hard gate is local (pre-commit, commit-msg and pre-push hooks), because anything pushed to a public repo is already public.
+name: privacy
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: History (authors, messages, every file ever added)
+        run: python3 -I .github/privacy_gate.py history
+        env:
+          PRIVACY_TERM_HASHES: ${{ secrets.PRIVACY_TERM_HASHES }}
+      - name: Current files
+        run: python3 -I .github/privacy_gate.py tree .
+        env:
+          PRIVACY_TERM_HASHES: ${{ secrets.PRIVACY_TERM_HASHES }}

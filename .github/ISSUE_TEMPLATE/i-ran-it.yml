@@ -1,0 +1,30 @@
+name: I ran it
+description: You reran an experiment. Share your numbers, whatever they are.
+title: "[ran it] Experiment NN on <your hardware>"
+labels: ["ran-it"]
+body:
+  - type: input
+    id: experiment
+    attributes:
+      label: Which experiment?
+      placeholder: "01"
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: Hardware, model and quant, serving engine and version, harness.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Your numbers
+      description: Paste the result table or JSON. Say what differs from mine and why you think it does.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything that broke or surprised you

@@ -1,29 +1,29 @@
 # receipts
 
-**Live AI experiments on one box. Every number comes with the files behind it.**
+**Live AI experiments on one Nvidia Spark GB10. Every number comes with the code, the raw logs and the commands to rerun it.**
 
-One experiment a week, posted daily on [X](https://x.com/deepmugs). The bet is committed here before the first run. The result goes up on Friday, pass or fail, with the code so you can run it yourself.
+One experiment a week, with daily updates on [X](https://x.com/deepmugs). The pass mark is committed here before the first run. The result lands on Friday, pass or fail, with code you can run on your own setup.
 
 ## Experiments
 
-| # | Question | The bet | Result |
+| # | Experiment | Pass mark | Status |
 |---|---|---|---|
-| [01](experiments/01-trending-vs-real-work/) | Is the top trending local model the best one for real work? | Qwen3.8-27B beats Inkling 2 Mini and Qwen3.6-35B-A3B on 20 real tasks | Fri 4 Dec |
+| [01](experiments/01-trending-vs-real-work/) | 4 local models (Inkling 2 Mini, Qwen3.8-27B, Qwen3.6-35B-A3B, Nemotron 3.5 Super) on 20 real coding and extraction tasks | Qwen3.8-27B scores higher than Inkling 2 Mini and Qwen3.6-35B-A3B. A tie fails. Nemotron is ranked alongside | Running, result Fri 4 Dec |
 
 ## How every experiment works
 
-- **The bet comes first.** It is committed before the first run, so the commit date proves it wasn't adjusted later.
-- **Real work, not synthetic benchmarks.** Tasks come from real projects and are scored against what actually happened.
-- **Same conditions for every model:** the same prompt, settings and time limit.
-- **A fail is posted exactly like a pass.**
-- **Each folder has** the question, the bet, a daily log, the result, the code, the raw numbers, and the commands to rerun it.
+- **Pass mark first.** It is committed before the first run, so the commit date proves the target never moved.
+- **Real tasks, automatic checks.** Tasks come from real projects and are graded by their test suites or by checks on the output.
+- **Locked conditions.** Every model gets the same prompt, settings and time limit, written down in the experiment folder.
+- **A fail is posted like a pass:** same format, same Friday slot.
+- **Each folder has** the question, the pass mark, a daily log, the raw numbers, the code and the commands to rerun it.
 
-## Ran one yourself?
+## Share your own run
 
-Open an [I ran it](../../issues/new?template=i-ran-it.yml) issue with your numbers and setup. A different result is the most useful kind.
+Open an [I ran it](https://github.com/deepmugs/receipts/issues/new?template=i-ran-it.yml) issue with your numbers and setup. Different hardware and different results are the most useful kind.
 
-## Setup
+## Default setup
 
-One NVIDIA GB10 box with 128 GB of unified memory. Local models only, unless an experiment says otherwise.
+One Nvidia Spark GB10 with 128 GB of unified memory. Local models only ($0 cloud), unless an experiment says otherwise. Each folder lists the exact model files, server and date.
 
 MIT licensed.

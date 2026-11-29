@@ -1,8 +1,12 @@
 # Experiment 01: 4 local models on 20 real coding and extraction tasks
 
-**Status:** running, 30 Nov to 4 Dec 2026
+**Status:** running, 30 Nov to 4 Dec 2026. Write-up: Monday 7 Dec.
 
 On 29 Nov 2026, Inkling 2 Mini was the top trending model on Hugging Face. This experiment puts it head to head with Qwen3.8-27B, Qwen3.6-35B-A3B and Nemotron 3.5 Super on 20 real tasks from my own projects.
+
+## Why it matters for a business
+
+For teams running open models on their own hardware: before switching to a trending model, test it on 20 of your own finished tasks, scored by their own tests, with the pass mark written down first. This experiment measures what that check costs (machine hours on one Nvidia Spark GB10, $0 cloud) and how much finished work each model delivers per machine hour.
 
 ## Pass mark
 
@@ -32,20 +36,19 @@ Both comparisons must hold, and a tie counts as a fail. Nemotron 3.5 Super runs 
 - **Locked settings:** the same prompt, reasoning effort "medium", and a 20-minute limit per request, for all 4 models.
 - **Isolation:** all model-written code runs in a container with no network.
 
-The 20 tasks stay private, because they contain private code. On Friday the harness ships here with a small made-up sample set, so you can run the same test on your own tasks.
+The 20 tasks stay private, because they contain private code. With the write-up, the harness ships here with a small made-up sample set, so you can run the same test on your own tasks.
 
 **Scope:** 20 tasks from one developer's projects on one Nvidia Spark GB10. Rankings can change with other languages, prompts or task mixes.
 
-## Daily log
+## Schedule
 
-| Day | What happens |
+| When | What happens |
 |---|---|
-| Mon 30 Nov | Pass mark committed; Experiment 01 starts |
-| Tue 1 Dec | 5 rules that stop a model from gaming a coding test. At 23:00 CET, one fact is hidden in a 90,000-token prompt for each model |
-| Wed 2 Dec | Hidden-fact results. Full run overnight, 23:00 to 09:00 CET: 4 models × 20 tasks |
-| Thu 3 Dec | First findings from the logs. This is the backup night if the run isn't finished |
-| Fri 4 Dec | Scores, pass or fail; how stable the ranking is with fewer tasks; raw logs and the harness |
+| Sun 29 Nov | Pass mark committed |
+| This week | All 4 models run back to back on the 20 tasks (80 task runs), one after another |
+| Mon 7 Dec | Write-up: scores, pass or fail, the logs, the business case, the raw numbers and the harness |
+| Tue 8 to Thu 10 Dec | Short posts on X from the write-up: the logs, the business case, why a 5-task spot check misleads |
 
 ## Run it yourself
 
-The harness, the sample set, the raw logs and the commands to rerun it land here on Friday 4 Dec.
+The harness, the sample set, the raw logs and the commands to rerun it land here with the write-up on Monday 7 Dec.

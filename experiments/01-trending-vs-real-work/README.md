@@ -2,7 +2,7 @@
 
 **Status:** running, 30 Nov to 4 Dec 2026. Write-up: Monday 7 Dec.
 
-On 29 Nov 2026, Inkling 2 Mini was the top trending model on Hugging Face. This experiment puts it head to head with Qwen3.8-27B and Qwen3.6-35B-A3B on 20 real tasks from my own projects.
+On 29 Nov 2026, Inkling 2 Mini was the top trending model on Hugging Face. This experiment puts it head to head with Qwen3.8-27B and Qwen3.6-35B-A3B on 20 real tasks from my own projects, with Qwen3.8 Flash-Next, the model this machine runs every day, ranked alongside.
 
 ## Why it matters for a business
 
@@ -14,7 +14,7 @@ Committed before the first run (see [`pass-mark.md`](pass-mark.md) and its commi
 
 > Qwen3.8-27B scores higher than both Inkling 2 Mini and Qwen3.6-35B-A3B on the same 20 tasks.
 
-Both comparisons must hold, and a tie counts as a fail. Nemotron 3.5 Super was to be ranked in the same table, outside the pass mark; it was dropped before the first completed run (see Setup).
+Both comparisons must hold, and a tie counts as a fail. Nemotron 3.5 Super was to be ranked in the same table, outside the pass mark; it was dropped before the first completed run, and Qwen3.8 Flash-Next is ranked in its place, also outside the pass mark (see Setup).
 
 ## Setup
 

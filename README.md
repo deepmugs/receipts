@@ -8,7 +8,7 @@ One experiment a week, each with a practical business use. The pass mark is comm
 
 | # | Experiment | Pass mark | Status |
 |---|---|---|---|
-| [01](experiments/01-trending-vs-real-work/) | 4 local models (Inkling 2 Mini, Qwen3.8-27B, Qwen3.6-35B-A3B, Nemotron 3.5 Super) on 20 real coding and extraction tasks | Qwen3.8-27B scores higher than Inkling 2 Mini and Qwen3.6-35B-A3B. A tie fails. Nemotron is ranked alongside | Running, write-up Mon 7 Dec |
+| [01](experiments/01-trending-vs-real-work/) | 4 local models (Inkling 2 Mini, Qwen3.8-27B, Qwen3.6-35B-A3B, Qwen3.8 Flash-Next) on 20 real coding and extraction tasks | Qwen3.8-27B scores higher than Inkling 2 Mini and Qwen3.6-35B-A3B. A tie fails. Flash-Next is ranked alongside | Running, write-up Mon 7 Dec |
 
 ## How every experiment works
 

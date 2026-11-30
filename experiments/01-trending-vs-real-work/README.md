@@ -19,14 +19,16 @@ Both comparisons must hold, and a tie counts as a fail. Nemotron 3.5 Super runs 
 ## Setup
 
 - **Hardware and cost:** one Nvidia Spark GB10 (128 GB unified memory). Local serving only, $0 cloud.
-- **Models and server:** all four run on SGLang, one at a time.
+- **Models and server:** one model at a time, each on a serving recipe already proven on this hardware, used as published.
 
-  | Model | Weights |
-  |---|---|
-  | Qwen3.8-27B | `RadixArk/Qwen3.8-27B-NVFP4`, with a DFlash draft model |
-  | Qwen3.6-35B-A3B | `unsloth/Qwen3.6-35B-A3B-NVFP4`, with `z-lab/Qwen3.6-35B-A3B-DFlash` |
-  | Inkling 2 Mini | `thinkingmachines/Inkling-2-Mini`, SGLang's Inkling image |
-  | Nemotron 3.5 Super | `nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4` |
+  | Model | Weights | Server and recipe |
+  |---|---|---|
+  | Qwen3.8-27B | `RadixArk/Qwen3.8-27B-NVFP4`, with a DFlash draft model | SGLang 0.5.22, the setup this machine ran in daily use for weeks |
+  | Qwen3.6-35B-A3B | `nvidia/Qwen3.6-35B-A3B-NVFP4` | vLLM 0.28.0, the DGX Spark profile from vLLM's official recipes |
+  | Inkling 2 Mini | `thinkingmachines/Inkling-2-Mini` | SGLang's Inkling image, the DGX Spark recipe from SGLang's cookbook |
+  | Nemotron 3.5 Super | `nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4` | vLLM 0.31.0, the DGX Spark profile from vLLM's official recipes |
+
+  **Setup change before the first run (30 Nov):** on the first attempt, two servers did not start. Qwen3.6-35B-A3B ran on a mix of community weights with no published Spark recipe. Nemotron's SGLang recipe was refused by the current SGLang image and, once fixed by hand, ran the machine out of memory. Both now use vLLM's official DGX Spark recipes, as listed above. The pass mark, the task set and the scoring are unchanged, and no model had completed a task when the setup changed.
 
 - **Task set:** 20 tasks, scored 0 to 20, frozen before any run (set sha256 `7c9449df556e1f21d778d624842e5076606cf0833cb643b261f81c182552c0ae`). If one byte changes, the run refuses to start.
   - **Coding:** the 16 most recent backend tasks from my own product's development where the accepted change passes every check and the starting code fails at least one.

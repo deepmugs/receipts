@@ -34,6 +34,8 @@ Both comparisons must hold, and a tie counts as a fail. Nemotron 3.5 Super was t
 
   **Added the same evening:** Qwen3.8 Flash-Next, the model this machine switched to for daily use on 25 Nov, is ranked in the same table, outside the pass mark. In daily use its server caps a reply at 32,768 tokens and its thinking at 20,000 when a request sets no limit. The other servers have neither cap, so for this run both are lifted: the reply budget is 131,072 tokens and there is no thinking cap.
 
+  **Added on 1 Dec, after the four legs had run:** a fifth leg runs Qwen3.8 Flash-Next on its daily-use server exactly as it runs, with both caps in place, also outside the pass mark. It shows whether lifting the caps changed its result. The pass mark, the task set and the scoring are unchanged.
+
 - **Task set:** 20 tasks, scored 0 to 20, frozen before any run (set sha256 `7c9449df556e1f21d778d624842e5076606cf0833cb643b261f81c182552c0ae`). If one byte changes, the run refuses to start.
   - **Coding:** the 16 most recent backend tasks from my own product's development where the accepted change passes every check and the starting code fails at least one.
   - **Extraction:** sources from 2 nights of my nightly fact-sheet job, split into 4 sets.

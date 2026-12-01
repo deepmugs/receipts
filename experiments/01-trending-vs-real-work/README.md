@@ -1,6 +1,6 @@
 # Experiment 01: 4 local models on 20 real coding and extraction tasks
 
-**Status:** running, 30 Nov to 4 Dec 2026. Write-up: Monday 7 Dec.
+**Status:** PASS. Run finished 1 Dec 2026. Write-up: Monday 7 Dec.
 
 On 29 Nov 2026, Inkling 2 Mini was the top trending model on Hugging Face. This experiment puts it head to head with Qwen3.8-27B and Qwen3.6-35B-A3B on 20 real tasks from my own projects, with Qwen3.8 Flash-Next, the model this machine runs every day, ranked alongside.
 
@@ -15,6 +15,20 @@ Committed before the first run (see [`pass-mark.md`](pass-mark.md) and its commi
 > Qwen3.8-27B scores higher than both Inkling 2 Mini and Qwen3.6-35B-A3B on the same 20 tasks.
 
 Both comparisons must hold, and a tie counts as a fail. Nemotron 3.5 Super was to be ranked in the same table, outside the pass mark; it was dropped before the first completed run, and Qwen3.8 Flash-Next is ranked in its place, also outside the pass mark (see Setup).
+
+## Result
+
+PASS. Qwen3.8-27B scored higher than both Inkling 2 Mini and Qwen3.6-35B-A3B.
+
+| Model | Total /20 | Coding /16 | Extraction /4 | Machine time |
+|---|---|---|---|---|
+| Qwen3.8-27B | 15 | 11 | 4 | 1 h 20 min |
+| Inkling 2 Mini | 10 | 6 | 4 | 1 h 52 min |
+| Qwen3.6-35B-A3B | 8 | 5 | 3 | 1 h 26 min |
+| Qwen3.8 Flash-Next, daily-use server (outside the pass mark) | 18 | 14 | 4 | 1 h 04 min |
+| Qwen3.8 Flash-Next, caps lifted (outside the pass mark) | 14 | 10 | 4 | 1 h 22 min |
+
+Each model ran all 20 tasks once, 4 at a time. The logs, the reasons attempts failed and the business case come with the write-up on Monday 7 Dec.
 
 ## Setup
 
@@ -53,7 +67,7 @@ The 20 tasks stay private, because they contain private code. With the write-up,
 | When | What happens |
 |---|---|
 | Sun 29 Nov | Pass mark committed |
-| This week | All 4 models run back to back on the 20 tasks (80 task runs), one after another |
+| Tue 1 Dec | All 4 models ran back to back on the 20 tasks (80 task runs), then a fifth run of Flash-Next on its daily-use server |
 | Mon 7 Dec | Write-up: scores, pass or fail, the logs, the business case, the raw numbers and the harness |
 | Tue 8 to Thu 10 Dec | Short posts on X from the write-up: the logs, the business case, why a 5-task spot check misleads |
 

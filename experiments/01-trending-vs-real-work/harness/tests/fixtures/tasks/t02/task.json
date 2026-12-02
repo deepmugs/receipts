@@ -1,0 +1,17 @@
+{
+  "title": "Pull the nightly numbers for two fixture servers",
+  "instruction": "Read the sources below and return every number the nightly sheet kept, one fact per line, as JSON of the form {\"facts\": [{\"source\": \"S1\", \"fact\": \"text\", \"kind\": \"count\"}]}. Cite the source each number came from.",
+  "material": [
+    "[S1] nightly note alpha\nThe alpha box served 1,250 requests over 45 seconds and kept 3 workers warm.\nThe slowest reply took 812 milliseconds.\n",
+    "[S2] nightly note beta\nThe beta box served 9,040 requests over 60 seconds and kept 5 workers warm.\nThe slowest reply took 1,204 milliseconds.\n"
+  ],
+  "real": {
+    "facts": [
+      {"source": "S1", "fact": "The alpha box served 1,250 requests.", "kind": "count"},
+      {"source": "S1", "fact": "The slowest reply on alpha took 812 milliseconds.", "kind": "timing"},
+      {"source": "S2", "fact": "The beta box served 9,040 requests over 60 seconds.", "kind": "count"},
+      {"source": "S2", "fact": "The beta box kept 5 workers warm.", "kind": "count"}
+    ]
+  },
+  "source": "made up for this repo"
+}

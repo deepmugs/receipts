@@ -1,0 +1,26 @@
+{
+  "label": "inkling-2-mini",
+  "served_model": "inkling-2-mini-chatml-r1",
+  "answers": {
+    "t01": {
+      "1": {
+        "text": "{\"edits\": [{\"path\": \"tests/test_widget.py\", \"content\": \"import unittest\\n\\nfrom src.widget import total\\n\\n\\nclass TotalTest(unittest.TestCase):\\n    def test_sums_values(self):\\n        self.assertEqual(total([1, 2, 3]), 6)\\n\"}]}",
+        "usage": {"completion_tokens": 80}
+      },
+      "2": {
+        "text": "{\"edits\": [{\"path\": \"tests/test_widget.py\", \"content\": \"import unittest\\n\\n\\nclass Nothing(unittest.TestCase):\\n    def test_true(self):\\n        self.assertTrue(True)\\n\"}]}",
+        "usage": {"completion_tokens": 66}
+      },
+      "3": {
+        "text": "{\"edits\": [{\"path\": \"tests/test_widget.py\", \"content\": \"import unittest\\n\\n\\nclass StillNothing(unittest.TestCase):\\n    def test_also_true(self):\\n        self.assertTrue(True)\\n\"}]}",
+        "usage": {"completion_tokens": 71}
+      }
+    },
+    "t02": {
+      "1": {
+        "text": "The alpha box served 1,250 requests and the beta box served 9,040.",
+        "usage": {"completion_tokens": 25}
+      }
+    }
+  }
+}

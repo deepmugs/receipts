@@ -1,0 +1,16 @@
+{
+  "set_sha256": "3c26e91f2e70a6d4709ad59cf3cc507a1ba206570cb7ad44ca53a0578cfe06e0",
+  "rule": "synthetic set made up for this repo with the shapes the real set uses: a build task whose source is an object and a fact task whose material is one string",
+  "tasks": [
+    {
+      "id": "t01",
+      "kind": "build",
+      "sha256": "2802c0a49f4655cd0f7ea6f70fcaa31ce7eaf759a21484f0eea6405a45b78261"
+    },
+    {
+      "id": "t02",
+      "kind": "fact",
+      "sha256": "2ad9f16f3abb364c9d6db6fa4baab3111354ac5d06539f656434e1042af97906"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Standard library only: no third-party packages are needed.
+# pytest is provided by the runner image and is not a product dependency.

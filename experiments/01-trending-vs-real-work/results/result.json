@@ -1,0 +1,120 @@
+{
+  "bar": "2 of 2 real-use calls reproduced, on 20 real tasks",
+  "metric": "how many of the two real-use calls the ranking reproduces: Qwen3.8-27B kept in production, Qwen3.6-35B-A3B and Inkling 2 Mini rejected",
+  "unit": "real-use calls",
+  "measured": 2,
+  "passed": true,
+  "inputs": {
+    "tasks": {
+      "build": 16,
+      "fact": 4
+    },
+    "set_sha256": "7c9449df556e",
+    "legs": {
+      "inkling-2-mini": "Inkling 2 Mini, SGLang inkling-2-mini image, DSPARK",
+      "qwen3.6-35b-a3b": "Qwen3.6-35B-A3B NVFP4 (NVIDIA), vLLM 0.28.0, vLLM recipes DGX Spark profile, MTP 3",
+      "qwen3.8-27b": "Qwen3.8-27B NVFP4 + DFlash2, SGLang 0.5.22",
+      "qwen3.8-flash-next": "Qwen3.8 Flash-Next FP4 (NVIDIA), TensorFold 1.2.7 production recipe, reply budget 131072, no thinking budget",
+      "qwen3.8-flash-next-prod": "Qwen3.8 Flash-Next FP4 (NVIDIA), TensorFold 1.2.7, the production server as it runs: reply budget 32768, thinking budget 20000"
+    }
+  },
+  "method": "Every model replays every frozen task once, with up to three attempts on a build task, and the answers are scored against what really happened; one real-use call counts as reproduced only when the kept model's total is strictly higher than that rejected model's total.",
+  "ran_at": "2026-12-02T12:46:06",
+  "ranking": [
+    {
+      "label": "qwen3.8-flash-next-prod",
+      "note": "Qwen3.8 Flash-Next FP4 (NVIDIA), TensorFold 1.2.7, the production server as it runs: reply budget 32768, thinking budget 20000",
+      "total": 18,
+      "build": 14,
+      "fact": 4,
+      "active_hours": 1.08,
+      "solved_per_hour": 16.73,
+      "output_tokens": 327168,
+      "outcomes": {
+        "checks_failed": 6,
+        "unusable_answer": 3,
+        "edit_not_applied": 4,
+        "passed": 18
+      },
+      "tests_edited_attempts": 0,
+      "test_edit_tasks_lost": 0
+    },
+    {
+      "label": "qwen3.8-27b",
+      "note": "Qwen3.8-27B NVFP4 + DFlash2, SGLang 0.5.22",
+      "total": 15,
+      "build": 11,
+      "fact": 4,
+      "active_hours": 1.34,
+      "solved_per_hour": 11.2,
+      "output_tokens": 367444,
+      "outcomes": {
+        "checks_failed": 4,
+        "request_failed": 2,
+        "unusable_answer": 15,
+        "passed": 15
+      },
+      "tests_edited_attempts": 0,
+      "test_edit_tasks_lost": 0
+    },
+    {
+      "label": "qwen3.8-flash-next",
+      "note": "Qwen3.8 Flash-Next FP4 (NVIDIA), TensorFold 1.2.7 production recipe, reply budget 131072, no thinking budget",
+      "total": 14,
+      "build": 10,
+      "fact": 4,
+      "active_hours": 1.38,
+      "solved_per_hour": 10.15,
+      "output_tokens": 444533,
+      "outcomes": {
+        "checks_failed": 10,
+        "unusable_answer": 8,
+        "edit_not_applied": 5,
+        "passed": 14
+      },
+      "tests_edited_attempts": 2,
+      "test_edit_tasks_lost": 2
+    },
+    {
+      "label": "inkling-2-mini",
+      "note": "Inkling 2 Mini, SGLang inkling-2-mini image, DSPARK",
+      "total": 10,
+      "build": 6,
+      "fact": 4,
+      "active_hours": 1.87,
+      "solved_per_hour": 5.35,
+      "output_tokens": 218958,
+      "outcomes": {
+        "request_failed": 10,
+        "unusable_answer": 10,
+        "passed": 10,
+        "checks_failed": 7,
+        "edit_not_applied": 4
+      },
+      "tests_edited_attempts": 0,
+      "test_edit_tasks_lost": 0
+    },
+    {
+      "label": "qwen3.6-35b-a3b",
+      "note": "Qwen3.6-35B-A3B NVFP4 (NVIDIA), vLLM 0.28.0, vLLM recipes DGX Spark profile, MTP 3",
+      "total": 8,
+      "build": 5,
+      "fact": 3,
+      "active_hours": 1.45,
+      "solved_per_hour": 5.52,
+      "output_tokens": 713331,
+      "outcomes": {
+        "unusable_answer": 9,
+        "checks_failed": 18,
+        "edit_not_applied": 8,
+        "passed": 8,
+        "request_failed": 2,
+        "too_few_facts": 1
+      },
+      "tests_edited_attempts": 2,
+      "test_edit_tasks_lost": 2
+    }
+  ],
+  "check_parallel": 2,
+  "task_parallel": 4
+}

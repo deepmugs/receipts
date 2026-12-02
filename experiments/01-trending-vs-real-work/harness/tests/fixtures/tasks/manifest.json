@@ -1,0 +1,16 @@
+{
+  "set_sha256": "4b9e71a20f418649909760e32bfad85be06d8c5b339f1df4bcb3edb9a659d7bc",
+  "rule": "synthetic set made up for this repo: one build task and one fact task, used only by tests and the demo",
+  "tasks": [
+    {
+      "id": "t01",
+      "kind": "build",
+      "sha256": "aa41ee9ccd5a7f8f27521182179991a191dd723dd12702cd51ee2ca74815540c"
+    },
+    {
+      "id": "t02",
+      "kind": "fact",
+      "sha256": "42de87469942ece122ed39ec709b003e72028b8a4d2f910b0c74d4b6e3911cfc"
+    }
+  ]
+}

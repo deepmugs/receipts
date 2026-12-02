@@ -1,0 +1,22 @@
+{
+  "label": "qwen3.8-27b",
+  "served_model": "qwen3.8-27b-2025-11-20-awq",
+  "answers": {
+    "t01": {
+      "1": {
+        "text": "{\"edits\": [{\"path\": \"src/widget.py\", \"content\": \"def total(values):\\n    return 0\\n\"}]}",
+        "usage": {"completion_tokens": 40}
+      },
+      "2": {
+        "text": "{\"edits\": [{\"path\": \"src/widget.py\", \"content\": \"\\\"\\\"\\\"Fixture helper used by the build task t01, as the change was accepted.\\\"\\\"\\\"\\n\\n\\ndef total(values):\\n    \\\"\\\"\\\"Return the sum of values, or 0 for an empty list.\\\"\\\"\\\"\\n    result = 0\\n    for value in values:\\n        result += value\\n    return result\\n\"}]}",
+        "usage": {"completion_tokens": 95}
+      }
+    },
+    "t02": {
+      "1": {
+        "text": "{\"facts\": [{\"source\": \"S1\", \"fact\": \"The alpha box served 1,250 requests over 45 seconds.\", \"kind\": \"count\"}, {\"source\": \"S1\", \"fact\": \"The slowest reply on alpha took 812 milliseconds.\", \"kind\": \"timing\"}, {\"source\": \"S2\", \"fact\": \"The beta box served 9,040 requests over 60 seconds.\", \"kind\": \"count\"}, {\"source\": \"S2\", \"fact\": \"The beta box kept 5 workers warm.\", \"kind\": \"count\"}]}",
+        "usage": {"completion_tokens": 120}
+      }
+    }
+  }
+}

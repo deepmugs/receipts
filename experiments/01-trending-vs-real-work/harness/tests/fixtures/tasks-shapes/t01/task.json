@@ -1,0 +1,31 @@
+{
+  "title": "Complete the total helper of the shapes fixture",
+  "acceptance": [
+    "total adds every value it is given.",
+    "An empty list gives 0.",
+    "Both checks of the task pass from the project root."
+  ],
+  "checks": [
+    "python3 -m pytest -q tests/test_widget.py",
+    "python3 -c \"from src.widget import total; assert total([1, 2, 3]) == 6\""
+  ],
+  "files_planned": [
+    "src/widget.py"
+  ],
+  "tests_given": [
+    "tests/test_widget.py"
+  ],
+  "code_files": [
+    "src/widget.py"
+  ],
+  "deleted_files": [],
+  "real": {
+    "rejections_before_accept": 0,
+    "checks_failing_at_start": 2
+  },
+  "source": {
+    "shelf": "shapes keeper notebook alpha",
+    "origin": "made up for this repo, as an object",
+    "recorded_at": "2025-03-03"
+  }
+}

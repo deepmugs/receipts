@@ -1,0 +1,5 @@
+# The offline runner for task checks: each check runs in its own container with no network,
+# as user 1000. Add whatever your own tasks' checks need (Node, a database driver, ...).
+FROM python:3.12-slim
+RUN pip install --no-cache-dir pytest && useradd -m -u 1000 runner
+USER 1000

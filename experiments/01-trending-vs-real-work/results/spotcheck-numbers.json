@@ -1,0 +1,36 @@
+{
+ "four_leg_hours": 6.03,
+ "swap_hours": 0.25,
+ "test_edits": 4,
+ "gap": 3.13,
+ "spotcheck": {
+  "5": {
+   "held_pct": 14.8,
+   "inkling_tied_or_beat_27b_pct": 24.0,
+   "picks": 15504
+  },
+  "10": {
+   "held_pct": 56.2,
+   "inkling_tied_or_beat_27b_pct": 4.7,
+   "picks": 184756
+  },
+  "15": {
+   "held_pct": 87.4,
+   "inkling_tied_or_beat_27b_pct": 0.0,
+   "picks": 15504
+  }
+ },
+ "order": [
+  "qwen3.8-flash-next-prod",
+  "qwen3.8-27b",
+  "inkling-2-mini",
+  "qwen3.6-35b-a3b"
+ ],
+ "failed_attempts": {
+  "qwen3.8-flash-next-prod": 13,
+  "qwen3.8-27b": 21,
+  "qwen3.8-flash-next": 23,
+  "inkling-2-mini": 31,
+  "qwen3.6-35b-a3b": 38
+ }
+}

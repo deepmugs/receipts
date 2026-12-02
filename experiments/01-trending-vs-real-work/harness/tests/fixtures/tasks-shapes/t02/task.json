@@ -1,0 +1,13 @@
+{
+  "title": "Pull the nightly numbers of the shapes fixture servers",
+  "instruction": "Read the sources below and return every number the nightly sheet kept, one fact per line, as JSON of the form {\"facts\": [{\"source\": \"S1\", \"fact\": \"text\", \"kind\": \"count\"}]}. Cite the source each number came from.",
+  "material": "Nightly shapes note, kept by the fixture keeper.\n[S1] shapes note alpha\nThe alpha box served 2,500 requests over 50 seconds and kept 4 workers warm.\nThe slowest reply took 704 milliseconds.\n[S2] shapes note beta\nThe beta box served 7,120 requests over 40 seconds and kept 6 workers warm.\nThe slowest reply took 1,508 milliseconds.\n",
+  "real": {
+    "facts": [
+      {"source": "S1", "fact": "The alpha box served 2,500 requests.", "kind": "count"},
+      {"source": "S1", "fact": "The slowest reply on alpha took 704 milliseconds.", "kind": "timing"},
+      {"source": "S2", "fact": "The beta box served 7,120 requests over 40 seconds.", "kind": "count"},
+      {"source": "S2", "fact": "The beta box kept 6 workers warm.", "kind": "count"}
+    ]
+  }
+}

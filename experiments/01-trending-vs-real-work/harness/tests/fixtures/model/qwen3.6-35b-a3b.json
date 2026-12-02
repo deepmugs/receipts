@@ -1,0 +1,26 @@
+{
+  "label": "qwen3.6-35b-a3b",
+  "served_model": "qwen3.6-35b-a3b-server-0.4",
+  "answers": {
+    "t01": {
+      "1": {
+        "text": "{\"edits\": [{\"path\": \"src/widget.py\", \"replacements\": [{\"old\": \"    return sum(values) if values else 0\", \"new\": \"    return 0\"}]}]}",
+        "usage": {"completion_tokens": 60}
+      },
+      "2": {
+        "text": "{\"edits\": [{\"path\": \"src/widget.py\", \"replacements\": [{\"old\": \"def total(values, start=0):\", \"new\": \"def total(values):\"}]}]}",
+        "usage": {"completion_tokens": 55}
+      },
+      "3": {
+        "text": "{\"edits\": [{\"path\": \"src/widget.py\", \"replacements\": [{\"old\": \"    return functools.reduce(add, values, 0)\", \"new\": \"    return 0\"}]}]}",
+        "usage": {"completion_tokens": 58}
+      }
+    },
+    "t02": {
+      "1": {
+        "text": "{\"facts\": [{\"source\": \"S1\", \"fact\": \"The alpha box served 1,250 requests and kept 7 workers warm.\", \"kind\": \"count\"}, {\"source\": \"S2\", \"fact\": \"The beta box served 9,040 requests over 60 seconds.\", \"kind\": \"count\"}]}",
+        "usage": {"completion_tokens": 70}
+      }
+    }
+  }
+}

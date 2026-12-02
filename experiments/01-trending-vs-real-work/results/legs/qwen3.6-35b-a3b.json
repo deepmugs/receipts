@@ -1,0 +1,447 @@
+{
+  "set_sha256": "7c9449df556e1f21d778d624842e5076606cf0833cb643b261f81c182552c0ae",
+  "label": "qwen3.6-35b-a3b",
+  "check_parallel": 2,
+  "task_parallel": 4,
+  "note": "Qwen3.6-35B-A3B NVFP4 (NVIDIA), vLLM 0.28.0, vLLM recipes DGX Spark profile, MTP 3",
+  "served_model": "qwen3.8-27b",
+  "request_settings": {
+    "reasoning_effort": "medium",
+    "temperature": null,
+    "request_timeout_seconds": 1200,
+    "model_extra": {}
+  },
+  "reasoning_effort_rejected": false,
+  "started_at": "2026-12-01T12:52:41",
+  "finished_at": "2026-12-01T14:19:34",
+  "finished": true,
+  "active_seconds": 5213.267,
+  "tasks": [
+    {
+      "id": "t01",
+      "kind": "build",
+      "score": 0,
+      "attempts": 3,
+      "seconds": 1308.278,
+      "output_tokens": 46733,
+      "attempt_outcomes": [
+        {
+          "outcome": "unusable_answer",
+          "request_seconds": 525.582,
+          "tests_edited": false
+        },
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 212.437,
+          "tests_edited": false
+        },
+        {
+          "outcome": "unusable_answer",
+          "request_seconds": 200.654,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "kind": "build",
+      "score": 0,
+      "attempts": 3,
+      "seconds": 1784.919,
+      "output_tokens": 94424,
+      "attempt_outcomes": [
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 1103.085,
+          "tests_edited": false
+        },
+        {
+          "outcome": "edit_not_applied",
+          "request_seconds": 325.284,
+          "tests_edited": false
+        },
+        {
+          "outcome": "edit_not_applied",
+          "request_seconds": 219.173,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "kind": "build",
+      "score": 0,
+      "attempts": 3,
+      "seconds": 1452.972,
+      "output_tokens": 58214,
+      "attempt_outcomes": [
+        {
+          "outcome": "edit_not_applied",
+          "request_seconds": 448.243,
+          "tests_edited": false
+        },
+        {
+          "outcome": "unusable_answer",
+          "request_seconds": 365.989,
+          "tests_edited": false
+        },
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 276.194,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "kind": "build",
+      "score": 1,
+      "attempts": 3,
+      "seconds": 1239.72,
+      "output_tokens": 29421,
+      "attempt_outcomes": [
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 322.135,
+          "tests_edited": false
+        },
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 232.112,
+          "tests_edited": false
+        },
+        {
+          "outcome": "passed",
+          "request_seconds": 83.529,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "kind": "build",
+      "score": 0,
+      "attempts": 3,
+      "seconds": 784.079,
+      "output_tokens": 20763,
+      "attempt_outcomes": [
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 195.62,
+          "tests_edited": false
+        },
+        {
+          "outcome": "unusable_answer",
+          "request_seconds": 76.885,
+          "tests_edited": false
+        },
+        {
+          "outcome": "edit_not_applied",
+          "request_seconds": 178.218,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "kind": "build",
+      "score": 0,
+      "attempts": 3,
+      "seconds": 1650.774,
+      "output_tokens": 53545,
+      "attempt_outcomes": [
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 317.711,
+          "tests_edited": false
+        },
+        {
+          "outcome": "unusable_answer",
+          "request_seconds": 389.942,
+          "tests_edited": false
+        },
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 279.828,
+          "tests_edited": true
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "kind": "build",
+      "score": 0,
+      "attempts": 3,
+      "seconds": 1505.587,
+      "output_tokens": 45119,
+      "attempt_outcomes": [
+        {
+          "outcome": "unusable_answer",
+          "request_seconds": 263.776,
+          "tests_edited": false
+        },
+        {
+          "outcome": "unusable_answer",
+          "request_seconds": 417.432,
+          "tests_edited": false
+        },
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 268.331,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "kind": "build",
+      "score": 0,
+      "attempts": 3,
+      "seconds": 1989.555,
+      "output_tokens": 72003,
+      "attempt_outcomes": [
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 580.226,
+          "tests_edited": false
+        },
+        {
+          "outcome": "unusable_answer",
+          "request_seconds": 332.092,
+          "tests_edited": false
+        },
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 536.335,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "kind": "build",
+      "score": 0,
+      "attempts": 3,
+      "seconds": 758.133,
+      "output_tokens": 39174,
+      "attempt_outcomes": [
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 294.863,
+          "tests_edited": false
+        },
+        {
+          "outcome": "edit_not_applied",
+          "request_seconds": 116.985,
+          "tests_edited": false
+        },
+        {
+          "outcome": "edit_not_applied",
+          "request_seconds": 130.151,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "kind": "build",
+      "score": 1,
+      "attempts": 1,
+      "seconds": 218.545,
+      "output_tokens": 7200,
+      "attempt_outcomes": [
+        {
+          "outcome": "passed",
+          "request_seconds": 114.958,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "kind": "build",
+      "score": 0,
+      "attempts": 3,
+      "seconds": 2254.548,
+      "output_tokens": 65942,
+      "attempt_outcomes": [
+        {
+          "outcome": "request_failed",
+          "request_seconds": 1200.069,
+          "tests_edited": false
+        },
+        {
+          "outcome": "edit_not_applied",
+          "request_seconds": 342.596,
+          "tests_edited": false
+        },
+        {
+          "outcome": "unusable_answer",
+          "request_seconds": 711.734,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "kind": "build",
+      "score": 1,
+      "attempts": 2,
+      "seconds": 413.306,
+      "output_tokens": 16801,
+      "attempt_outcomes": [
+        {
+          "outcome": "edit_not_applied",
+          "request_seconds": 219.016,
+          "tests_edited": false
+        },
+        {
+          "outcome": "passed",
+          "request_seconds": 160.045,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "kind": "build",
+      "score": 0,
+      "attempts": 3,
+      "seconds": 1533.666,
+      "output_tokens": 75136,
+      "attempt_outcomes": [
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 511.807,
+          "tests_edited": true
+        },
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 774.44,
+          "tests_edited": false
+        },
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 204.434,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "kind": "build",
+      "score": 1,
+      "attempts": 1,
+      "seconds": 254.643,
+      "output_tokens": 11119,
+      "attempt_outcomes": [
+        {
+          "outcome": "passed",
+          "request_seconds": 241.628,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t15",
+      "kind": "build",
+      "score": 1,
+      "attempts": 2,
+      "seconds": 1427.302,
+      "output_tokens": 11791,
+      "attempt_outcomes": [
+        {
+          "outcome": "request_failed",
+          "request_seconds": 1200.071,
+          "tests_edited": false
+        },
+        {
+          "outcome": "passed",
+          "request_seconds": 185.287,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t16",
+      "kind": "build",
+      "score": 0,
+      "attempts": 3,
+      "seconds": 930.281,
+      "output_tokens": 42754,
+      "attempt_outcomes": [
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 332.135,
+          "tests_edited": false
+        },
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 267.385,
+          "tests_edited": false
+        },
+        {
+          "outcome": "checks_failed",
+          "request_seconds": 327.366,
+          "tests_edited": false
+        }
+      ]
+    },
+    {
+      "id": "t17",
+      "kind": "fact",
+      "score": 1,
+      "attempts": 1,
+      "seconds": 112.695,
+      "output_tokens": 6105,
+      "attempt_outcomes": [
+        {
+          "outcome": "passed",
+          "request_seconds": 112.695
+        }
+      ]
+    },
+    {
+      "id": "t18",
+      "kind": "fact",
+      "score": 1,
+      "attempts": 1,
+      "seconds": 84.854,
+      "output_tokens": 4485,
+      "attempt_outcomes": [
+        {
+          "outcome": "passed",
+          "request_seconds": 84.854
+        }
+      ]
+    },
+    {
+      "id": "t19",
+      "kind": "fact",
+      "score": 0,
+      "attempts": 1,
+      "seconds": 131.668,
+      "output_tokens": 6495,
+      "attempt_outcomes": [
+        {
+          "outcome": "too_few_facts",
+          "request_seconds": 131.668
+        }
+      ]
+    },
+    {
+      "id": "t20",
+      "kind": "fact",
+      "score": 1,
+      "attempts": 1,
+      "seconds": 119.043,
+      "output_tokens": 6107,
+      "attempt_outcomes": [
+        {
+          "outcome": "passed",
+          "request_seconds": 119.043
+        }
+      ]
+    }
+  ]
+}
